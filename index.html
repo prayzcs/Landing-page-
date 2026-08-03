@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DJ NAME — Booking &amp; Events</title>
+<meta name="description" content="Offizielle Booking-Seite von DJ NAME. Techno &amp; House DJ für Clubs, Festivals und private Events. Jetzt anfragen.">
+
+<!-- ===================================================================
+  ANLEITUNG / SETUP
+  1. Alle Vorkommen von "DJ NAME" durch deinen Künstlernamen ersetzen.
+  2. In script.js: FORMSPREE_ENDPOINT mit deiner eigenen Formspree-URL
+     ersetzen (kostenloser Account auf https://formspree.io).
+  3. Bilder im Ordner /assets durch eigene Fotos ersetzen (gleiche
+     Dateinamen beibehalten oder Pfade in index.html anpassen).
+  4. Social-Links (Instagram, SoundCloud, Spotify, YouTube, TikTok)
+     unten im Footer und im Hero-Bereich anpassen.
+  5. SoundCloud/Spotify Embed-Links im Mixes-Bereich ersetzen.
+=================================================================== -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <div class="nav-inner container">
+    <a href="#home" class="logo">DJ<span>NAME</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#mixes" class="nav-link">Mixes</a>
+      <a href="#gallery" class="nav-link">Gallery</a>
+      <a href="#events" class="nav-link">Events</a>
+      <a href="#booking" class="nav-link nav-cta">Booking</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-noise" aria-hidden="true"></div>
+  <div class="container hero-content">
+    <p class="eyebrow reveal">Techno &amp; House DJ</p>
+    <h1 class="hero-title reveal">DJ NAME</h1>
+    <p class="hero-sub reveal">Verfügbar für Clubs, Festivals &amp; private Events weltweit.</p>
+    <div class="hero-actions reveal">
+      <a href="#booking" class="btn btn-primary">Jetzt buchen</a>
+      <a href="#mixes" class="btn btn-ghost">Mixes anhören</a>
+    </div>
+    <div class="hero-socials reveal">
+      <a href="#" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+      <a href="#" target="_blank" rel="noopener" aria-label="SoundCloud">SC</a>
+      <a href="#" target="_blank" rel="noopener" aria-label="Spotify">SP</a>
+      <a href="#" target="_blank" rel="noopener" aria-label="YouTube">YT</a>
+      <a href="#" target="_blank" rel="noopener" aria-label="TikTok">TT</a>
+    </div>
+  </div>
+  <a href="#about" class="scroll-hint" aria-label="Nach unten scrollen">
+    <span></span>
+  </a>
+</section>
+
+<!-- ===== STATS BAR ===== -->
+<section class="stats">
+  <div class="container stats-grid">
+    <div class="stat reveal">
+      <span class="stat-num" data-count="120">0</span><span class="stat-plus">+</span>
+      <span class="stat-label">Shows gespielt</span>
+    </div>
+    <div class="stat reveal">
+      <span class="stat-num" data-count="15">0</span><span class="stat-plus">+</span>
+      <span class="stat-label">Länder</span>
+    </div>
+    <div class="stat reveal">
+      <span class="stat-num" data-count="50">0</span><span class="stat-plus">K</span>
+      <span class="stat-label">Follower</span>
+    </div>
+    <div class="stat reveal">
+      <span class="stat-num" data-count="8">0</span>
+      <span class="stat-label">Jahre Erfahrung</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <div class="about-img-wrap">
+        <img src="assets/dj-photo.jpg" alt="DJ NAME beim Auflegen" onerror="this.parentElement.classList.add('img-fallback')">
+      </div>
+    </div>
+    <div class="about-text reveal">
+      <p class="section-eyebrow">Über mich</p>
+      <h2 class="section-title">Sound, der bewegt.</h2>
+      <p>
+        DJ NAME ist bekannt für energiegeladene Sets zwischen Techno und
+        Melodic House. Seit über acht Jahren steht DJ NAME auf Bühnen von
+        intimen Club-Nächten bis zu großen Festival-Mainstages und bringt
+        jedes Mal eine Crowd zum Kochen.
+      </p>
+      <p>
+        Ob Club, Festival, Corporate Event oder private Feier — DJ NAME
+        passt das Set individuell an Location und Publikum an und sorgt
+        für den perfekten Vibe von der ersten bis zur letzten Minute.
+      </p>
+      <div class="genre-tags">
+        <span>Techno</span>
+        <span>Melodic House</span>
+        <span>Progressive</span>
+        <span>Open Format</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MIXES ===== -->
+<section class="mixes" id="mixes">
+  <div class="container">
+    <p class="section-eyebrow center">Musik</p>
+    <h2 class="section-title center">Neueste Mixes</h2>
+    <div class="mixes-grid">
+      <div class="mix-embed reveal">
+        <iframe
+          title="SoundCloud Mix 1"
+          width="100%" height="166" scrolling="no" frameborder="no"
+          src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/soundcloud/soundcloud-you&color=%23ff2e88&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false">
+        </iframe>
+      </div>
+      <div class="mix-embed reveal">
+        <iframe
+          title="SoundCloud Mix 2"
+          width="100%" height="166" scrolling="no" frameborder="no"
+          src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/soundcloud/soundcloud-you&color=%2300e5ff&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false">
+        </iframe>
+      </div>
+      <div class="mix-embed reveal">
+        <iframe
+          title="SoundCloud Mix 3"
+          width="100%" height="166" scrolling="no" frameborder="no"
+          src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/soundcloud/soundcloud-you&color=%23b026ff&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false">
+        </iframe>
+      </div>
+    </div>
+    <p class="mixes-note">Embeds durch deine eigenen SoundCloud/Spotify-Links ersetzen (siehe Kommentar im HTML-Code).</p>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <p class="section-eyebrow center">Impressionen</p>
+    <h2 class="section-title center">Gallery</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal"><img src="assets/gallery-1.jpg" alt="Live Set 1" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+      <div class="gallery-item reveal"><img src="assets/gallery-2.jpg" alt="Live Set 2" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+      <div class="gallery-item reveal"><img src="assets/gallery-3.jpg" alt="Live Set 3" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+      <div class="gallery-item reveal"><img src="assets/gallery-4.jpg" alt="Live Set 4" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+      <div class="gallery-item reveal"><img src="assets/gallery-5.jpg" alt="Live Set 5" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+      <div class="gallery-item reveal"><img src="assets/gallery-6.jpg" alt="Live Set 6" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EVENTS / UPCOMING ===== -->
+<section class="events" id="events">
+  <div class="container">
+    <p class="section-eyebrow center">Termine</p>
+    <h2 class="section-title center">Kommende Events</h2>
+    <div class="events-list">
+      <div class="event-row reveal">
+        <div class="event-date"><span class="day">14</span><span class="month">Sep</span></div>
+        <div class="event-info">
+          <h3>Warehouse Nights</h3>
+          <p>Club Kollektiv — Berlin, DE</p>
+        </div>
+        <a href="#" class="btn btn-outline btn-sm" target="_blank" rel="noopener">Tickets</a>
+      </div>
+      <div class="event-row reveal">
+        <div class="event-date"><span class="day">02</span><span class="month">Okt</span></div>
+        <div class="event-info">
+          <h3>Sunset Festival</h3>
+          <p>Beachclub Riva — Zürich, CH</p>
+        </div>
+        <a href="#" class="btn btn-outline btn-sm" target="_blank" rel="noopener">Tickets</a>
+      </div>
+      <div class="event-row reveal">
+        <div class="event-date"><span class="day">28</span><span class="month">Okt</span></div>
+        <div class="event-info">
+          <h3>Halloween Rave</h3>
+          <p>Underground Hall — Wien, AT</p>
+        </div>
+        <a href="#" class="btn btn-outline btn-sm" target="_blank" rel="noopener">Tickets</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BOOKING FORM ===== -->
+<section class="booking" id="booking">
+  <div class="container booking-grid">
+    <div class="booking-intro reveal">
+      <p class="section-eyebrow">Booking</p>
+      <h2 class="section-title">Let's work together.</h2>
+      <p>
+        Du planst ein Event und möchtest DJ NAME buchen? Fülle das
+        Formular aus — ich melde mich in der Regel innerhalb von
+        48 Stunden mit Verfügbarkeit und Angebot zurück.
+      </p>
+      <ul class="booking-info-list">
+        <li><strong>Direkt:</strong> booking@djname.com</li>
+        <li><strong>Management:</strong> +49 000 0000000</li>
+        <li><strong>Standort:</strong> Berlin, Deutschland — weltweit buchbar</li>
+      </ul>
+    </div>
+
+    <form class="booking-form reveal" id="bookingForm" novalidate>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="name">Name *</label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-field">
+          <label for="email">E-Mail *</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+          <span class="error-msg"></span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label for="phone">Telefon</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel">
+        </div>
+        <div class="form-field">
+          <label for="eventType">Event-Art *</label>
+          <select id="eventType" name="eventType" required>
+            <option value="" disabled selected>Bitte wählen</option>
+            <option value="Club">Club</option>
+            <option value="Festival">Festival</option>
+            <option value="Private Feier">Private Feier</option>
+            <option value="Firmenevent">Firmenevent</option>
+            <option value="Hochzeit">Hochzeit</option>
+            <option value="Sonstiges">Sonstiges</option>
+          </select>
+          <span class="error-msg"></span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label for="eventDate">Datum der Veranstaltung *</label>
+          <input type="date" id="eventDate" name="eventDate" required>
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-field">
+          <label for="venue">Location / Stadt *</label>
+          <input type="text" id="venue" name="venue" required placeholder="z. B. Club X, Berlin">
+          <span class="error-msg"></span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label for="guests">Erwartete Gästezahl</label>
+          <input type="number" id="guests" name="guests" min="0" placeholder="z. B. 300">
+        </div>
+        <div class="form-field">
+          <label for="budget">Budget (€)</label>
+          <input type="text" id="budget" name="budget" placeholder="z. B. 1500–2000">
+        </div>
+      </div>
+
+      <div class="form-field">
+        <label for="message">Nachricht *</label>
+        <textarea id="message" name="message" rows="5" required placeholder="Erzähl mir mehr über dein Event: Uhrzeit, Set-Länge, Line-up, technische Ausstattung, etc."></textarea>
+        <span class="error-msg"></span>
+      </div>
+
+      <div class="form-field checkbox-field">
+        <input type="checkbox" id="consent" name="consent" required>
+        <label for="consent">Ich stimme zu, dass meine Angaben zur Bearbeitung meiner Booking-Anfrage gespeichert werden. *</label>
+        <span class="error-msg"></span>
+      </div>
+
+      <!-- Honeypot gegen Spam-Bots -->
+      <input type="text" name="_gotcha" class="honeypot" tabindex="-1" autocomplete="off">
+
+      <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+        <span class="btn-text">Booking-Anfrage senden</span>
+        <span class="btn-spinner" aria-hidden="true"></span>
+      </button>
+
+      <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <a href="#home" class="logo">DJ<span>NAME</span></a>
+    <div class="footer-socials">
+      <a href="#" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+      <a href="#" target="_blank" rel="noopener" aria-label="SoundCloud">SoundCloud</a>
+      <a href="#" target="_blank" rel="noopener" aria-label="Spotify">Spotify</a>
+      <a href="#" target="_blank" rel="noopener" aria-label="YouTube">YouTube</a>
+      <a href="#" target="_blank" rel="noopener" aria-label="TikTok">TikTok</a>
+    </div>
+    <p class="footer-copy">&copy; <span id="year"></span> DJ NAME. Alle Rechte vorbehalten.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Nach oben scrollen">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
