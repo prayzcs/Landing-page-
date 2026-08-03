@@ -14,7 +14,7 @@
   --neon-violet: #b026ff;
   --border: rgba(255, 255, 255, 0.08);
   --radius: 14px;
-  --font-display: 'Bebas Neue', sans-serif;
+  --font-display: 'Unbounded', sans-serif;
   --font-body: 'Space Grotesk', sans-serif;
   --shadow-glow: 0 0 40px rgba(255, 46, 136, 0.25);
 }
@@ -115,8 +115,9 @@ a { color: inherit; text-decoration: none; }
 }
 .logo {
   font-family: var(--font-display);
-  font-size: 1.6rem;
-  letter-spacing: 0.04em;
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: 0.01em;
 }
 .logo span {
   background: linear-gradient(135deg, var(--neon-pink), var(--neon-cyan));
@@ -199,9 +200,10 @@ a { color: inherit; text-decoration: none; }
 }
 .hero-title {
   font-family: var(--font-display);
-  font-size: clamp(3.5rem, 13vw, 9rem);
-  line-height: 0.95;
-  letter-spacing: 0.02em;
+  font-weight: 800;
+  font-size: clamp(2.6rem, 9vw, 6rem);
+  line-height: 1;
+  letter-spacing: -0.01em;
   background: linear-gradient(135deg, #fff 30%, var(--neon-pink) 70%, var(--neon-cyan) 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -279,8 +281,9 @@ section { padding: 110px 0; }
 }
 .section-title {
   font-family: var(--font-display);
-  font-size: clamp(2.2rem, 5vw, 3.4rem);
-  letter-spacing: 0.01em;
+  font-weight: 700;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  letter-spacing: -0.01em;
   margin-bottom: 22px;
 }
 .center { text-align: center; }
