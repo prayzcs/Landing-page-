@@ -11,10 +11,24 @@ const FORMSPREE_ENDPOINT = "https://formspree.io/f/xbdnnnob";
 document.addEventListener("DOMContentLoaded", () => {
   initNav();
   initRevealAnimations();
+  initImageFallbacks();
   initToTopButton();
   initBookingForm();
   document.getElementById("year").textContent = new Date().getFullYear();
 });
+
+// ---------------------------------------------------------------------
+// Image fallbacks: show a placeholder instead of a broken image
+// (kept in JS rather than inline onerror= so the CSP can drop
+// 'unsafe-inline' from script-src)
+// ---------------------------------------------------------------------
+function initImageFallbacks() {
+  document.querySelectorAll(".about-img-wrap img, .gallery-item img").forEach((img) => {
+    img.addEventListener("error", () => {
+      img.parentElement.classList.add("img-fallback");
+    });
+  });
+}
 
 // ---------------------------------------------------------------------
 // Navigation: sticky background + mobile toggle + active link highlight

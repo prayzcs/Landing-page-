@@ -9,6 +9,7 @@ von Promotern/Veranstaltern. Reines HTML/CSS/JS, kein Build-Prozess nötig.
 - `styles.css` — Dark/Club-Neon Design, vollständig responsive
 - `script.js` — Navigation, Scroll-Animationen, Formular-Validierung & -Versand
 - `assets/` — Ordner für eigene Fotos (Portrait, Gallery-Bilder)
+- `impressum.html` / `datenschutz.html` — rechtliche Pflichtseiten (siehe Punkt 6)
 
 ## Setup
 
@@ -36,6 +37,29 @@ von Promotern/Veranstaltern. Reines HTML/CSS/JS, kein Build-Prozess nötig.
 5. **Social-Links & Kontaktdaten**: `href="#"`-Platzhalter (Instagram,
    SoundCloud) im Hero und Footer sowie E-Mail/Telefon im Booking-Bereich
    anpassen.
+
+6. **Rechtliche Pflichtseiten ausfüllen (wichtig!)**: `impressum.html`
+   und `datenschutz.html` enthalten `[Platzhalter in eckigen Klammern]`
+   für deine echten Kontakt-/Firmendaten. In Deutschland ist ein
+   Impressum für praktisch jede Website Pflicht (§ 5 DDG), und die
+   Datenschutzerklärung muss die tatsächlich genutzten Dienste (aktuell:
+   Formspree, Google Fonts, SoundCloud, GitHub Pages Hosting) korrekt
+   benennen. Vor Veröffentlichung ausfüllen und im Zweifel rechtlich
+   prüfen lassen — dieses Template ersetzt keine Rechtsberatung.
+
+## Sicherheit
+
+- Content-Security-Policy und Referrer-Policy sind per `<meta>`-Tag
+  gesetzt (echte HTTP-Header sind auf GitHub Pages nicht konfigurierbar).
+  Erlaubt sind nur die tatsächlich genutzten Quellen: eigenes Origin,
+  Google Fonts, der SoundCloud-Player (iFrame) und Formspree (Formular).
+- Alle externen Links (`target="_blank"`) nutzen `rel="noopener noreferrer"`.
+- Keine Inline-Skripte/-Event-Handler (`onerror=` etc.) — alles läuft
+  über `script.js`, damit `script-src` ohne `'unsafe-inline'` auskommt.
+- Das Booking-Formular hat ein Honeypot-Feld gegen einfache Spam-Bots.
+- Passt du die Seite an (z. B. neue externe Embeds), musst du die
+  entsprechende Domain in der CSP in allen drei HTML-Dateien ergänzen,
+  sonst blockiert der Browser die Ressource.
 
 ## Features
 

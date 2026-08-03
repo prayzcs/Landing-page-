@@ -436,6 +436,8 @@ section { padding: 110px 0; }
 }
 .checkbox-field input { width: 18px; height: 18px; margin-top: 2px; accent-color: var(--neon-pink); }
 .checkbox-field label { font-size: 0.82rem; }
+.inline-link { color: var(--neon-cyan); text-decoration: underline; text-underline-offset: 2px; }
+.inline-link:hover { color: var(--text); }
 .honeypot {
   position: absolute;
   left: -9999px;
@@ -461,6 +463,36 @@ section { padding: 110px 0; }
 .form-status.success { color: #4ade80; }
 .form-status.error { color: #ff5c7a; }
 
+/* ---------- Legal pages (Impressum / Datenschutz) ---------- */
+.legal-page { padding-top: 160px; padding-bottom: 100px; }
+.legal-content { max-width: 760px; }
+.legal-banner {
+  background: rgba(255, 46, 136, 0.08);
+  border: 1px solid rgba(255, 46, 136, 0.35);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  font-size: 0.88rem;
+  color: var(--text-dim);
+  margin-bottom: 40px;
+}
+.legal-banner strong { color: var(--text); }
+.legal-content h1 { margin-bottom: 36px; }
+.legal-content h2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin: 36px 0 12px;
+}
+.legal-content p { color: var(--text-dim); margin-bottom: 12px; }
+.legal-list {
+  list-style: disc;
+  padding-left: 22px;
+  color: var(--text-dim);
+  margin-bottom: 12px;
+}
+.legal-list li { margin-bottom: 6px; }
+.legal-back { margin-top: 40px; }
+
 /* ---------- Footer ---------- */
 .footer {
   border-top: 1px solid var(--border);
@@ -485,6 +517,20 @@ section { padding: 110px 0; }
   transition: color .2s ease;
 }
 .footer-socials a:hover { color: var(--neon-pink); }
+.footer-legal {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.footer-legal a {
+  color: var(--text-dim);
+  font-size: 0.78rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color .2s ease;
+}
+.footer-legal a:hover { color: var(--text); }
 .footer-copy { color: var(--text-dim); font-size: 0.8rem; }
 
 /* ---------- To top button ---------- */
