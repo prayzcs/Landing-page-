@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Alucci — Booking Landing Page
+   alucci — Booking Landing Page
    Design: Dark / Club-Neon
    ========================================================================== */
 
@@ -268,40 +268,6 @@ a { color: inherit; text-decoration: none; }
   100% { top: 22px; opacity: 0; }
 }
 
-/* ---------- Stats ---------- */
-.stats {
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-  background: var(--bg-alt);
-}
-.stats-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  text-align: center;
-  padding: 48px 24px;
-}
-.stat-num {
-  font-family: var(--font-display);
-  font-size: clamp(2.2rem, 5vw, 3.2rem);
-  background: linear-gradient(135deg, var(--neon-pink), var(--neon-cyan));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-.stat-plus {
-  font-family: var(--font-display);
-  font-size: clamp(1.4rem, 3vw, 2rem);
-  color: var(--neon-cyan);
-}
-.stat-label {
-  display: block;
-  color: var(--text-dim);
-  font-size: 0.85rem;
-  margin-top: 6px;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-}
-
 /* ---------- Section shared ---------- */
 section { padding: 110px 0; }
 .section-eyebrow {
@@ -400,48 +366,6 @@ section { padding: 110px 0; }
 .gallery-item:hover img { transform: scale(1.08); }
 .gallery-item.img-fallback { display: flex; align-items: center; justify-content: center; }
 .gallery-item.img-fallback::after { content: "Bild hier einfügen"; color: var(--text-dim); font-size: 0.85rem; }
-
-/* ---------- Events ---------- */
-.events-list {
-  margin-top: 48px;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-.event-row {
-  display: flex;
-  align-items: center;
-  gap: 28px;
-  padding: 22px 28px;
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  transition: border-color .25s ease, transform .25s ease;
-}
-.event-row:hover { border-color: var(--neon-pink); transform: translateX(4px); }
-.event-date {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  width: 64px;
-  flex-shrink: 0;
-}
-.event-date .day {
-  font-family: var(--font-display);
-  font-size: 1.8rem;
-  color: var(--neon-pink);
-  line-height: 1;
-}
-.event-date .month {
-  font-size: 0.75rem;
-  text-transform: uppercase;
-  color: var(--text-dim);
-  letter-spacing: 0.08em;
-}
-.event-info { flex: 1; }
-.event-info h3 { font-size: 1.1rem; margin-bottom: 4px; }
-.event-info p { color: var(--text-dim); font-size: 0.88rem; }
 
 /* ---------- Booking ---------- */
 .booking { background: var(--bg-alt); }
@@ -588,7 +512,6 @@ section { padding: 110px 0; }
 @media (max-width: 900px) {
   .about-grid, .booking-grid { grid-template-columns: 1fr; gap: 40px; }
   .mixes-grid, .gallery-grid { grid-template-columns: repeat(2, 1fr); }
-  .stats-grid { grid-template-columns: repeat(2, 1fr); row-gap: 32px; }
 }
 
 @media (max-width: 720px) {
@@ -617,7 +540,6 @@ section { padding: 110px 0; }
   .mixes-grid, .gallery-grid { grid-template-columns: 1fr; }
   .form-row { grid-template-columns: 1fr; }
   .booking-form { padding: 24px; }
-  .event-row { flex-wrap: wrap; }
 }
 
 @media (prefers-reduced-motion: reduce) {

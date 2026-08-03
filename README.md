@@ -1,18 +1,18 @@
-# Alucci — Booking Landing Page
+# alucci — Booking Landing Page
 
 Vollständig funktionsfähige, responsive Landing Page für Booking-Anfragen
 von Promotern/Veranstaltern. Reines HTML/CSS/JS, kein Build-Prozess nötig.
 
 ## Struktur
 
-- `index.html` — Seiteninhalt (Hero, About, Mixes, Gallery, Events, Booking-Formular, Footer)
+- `index.html` — Seiteninhalt (Hero, About, Mixes, Gallery, Booking-Formular, Footer)
 - `styles.css` — Dark/Club-Neon Design, vollständig responsive
 - `script.js` — Navigation, Scroll-Animationen, Formular-Validierung & -Versand
 - `assets/` — Ordner für eigene Fotos (Portrait, Gallery-Bilder)
 
 ## Setup
 
-1. **Künstlername**: Aktuell auf `Alucci` gesetzt (Titel, Hero, Logo, Footer,
+1. **Künstlername**: Aktuell auf `alucci` gesetzt (Titel, Hero, Logo, Footer,
    About-Text in `index.html`). Bei Bedarf dort einfach ersetzen.
 
 2. **Booking-Formular aktivieren** (Formspree, kostenlos):
@@ -33,17 +33,15 @@ von Promotern/Veranstaltern. Reines HTML/CSS/JS, kein Build-Prozess nötig.
    SoundCloud-`iframe`-Links durch deine eigenen Track-/Playlist-Links
    ersetzen (oder gegen Spotify-Embeds tauschen).
 
-5. **Social-Links & Kontaktdaten**: `href="#"`-Platzhalter im Hero und
-   Footer sowie E-Mail/Telefon im Booking-Bereich anpassen.
-
-6. **Events pflegen**: Die drei Beispiel-Termine im `#events`-Bereich durch
-   echte Tour-Daten ersetzen oder Einträge duplizieren/entfernen.
+5. **Social-Links & Kontaktdaten**: `href="#"`-Platzhalter (Instagram,
+   SoundCloud) im Hero und Footer sowie E-Mail/Telefon im Booking-Bereich
+   anpassen.
 
 ## Features
 
 - Vollständig responsive (Desktop, Tablet, Mobile mit Hamburger-Menü)
 - Sticky Navigation mit Scroll-Hintergrund
-- Scroll-Reveal-Animationen & animierte Statistik-Zähler
+- Scroll-Reveal-Animationen
 - Barrierearmes, validiertes Booking-Formular mit Live-Fehlermeldungen,
   Honeypot-Spamschutz und Lade-/Erfolgs-/Fehlerstatus
 - Kein Framework, keine Abhängigkeiten außer Google Fonts

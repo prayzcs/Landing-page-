@@ -1,5 +1,5 @@
 // ==========================================================================
-// Alucci — Booking Landing Page
+// alucci — Booking Landing Page
 // ==========================================================================
 
 // Setze hier deine eigene Formspree-Endpoint-URL ein.
@@ -11,7 +11,6 @@ const FORMSPREE_ENDPOINT = "https://formspree.io/f/xbdnnnob";
 document.addEventListener("DOMContentLoaded", () => {
   initNav();
   initRevealAnimations();
-  initStatsCounter();
   initToTopButton();
   initBookingForm();
   document.getElementById("year").textContent = new Date().getFullYear();
@@ -65,45 +64,6 @@ function initRevealAnimations() {
     { threshold: 0.15 }
   );
   items.forEach((el) => observer.observe(el));
-}
-
-// ---------------------------------------------------------------------
-// Animated stat counters
-// ---------------------------------------------------------------------
-function initStatsCounter() {
-  const stats = document.querySelectorAll(".stat-num");
-  if (!stats.length) return;
-
-  const animateCount = (el) => {
-    const target = parseInt(el.dataset.count, 10) || 0;
-    const duration = 1400;
-    const start = performance.now();
-
-    const tick = (now) => {
-      const progress = Math.min((now - start) / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      el.textContent = Math.round(eased * target);
-      if (progress < 1) requestAnimationFrame(tick);
-    };
-    requestAnimationFrame(tick);
-  };
-
-  if (!("IntersectionObserver" in window)) {
-    stats.forEach(animateCount);
-    return;
-  }
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          animateCount(entry.target);
-          observer.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.5 }
-  );
-  stats.forEach((el) => observer.observe(el));
 }
 
 // ---------------------------------------------------------------------
