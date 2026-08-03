@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>alucci — Booking &amp; Events</title>
+<meta name="description" content="Offizielle Booking-Seite von alucci. Trance- &amp; Bounce-DJ für Clubs, Festivals und private Events. Jetzt anfragen.">
+
+<!-- Sicherheits-Header (echte HTTP-Header sind auf statischem Hosting wie
+     GitHub Pages nicht konfigurierbar, daher per <meta> gesetzt). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://w.soundcloud.com; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; base-uri 'self'; object-src 'none';">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<!-- ===================================================================
+  ANLEITUNG / SETUP
+  1. Alle Vorkommen von "alucci" durch deinen Künstlernamen ersetzen.
+  2. In script.js: FORMSPREE_ENDPOINT mit deiner eigenen Formspree-URL
+     ersetzen (kostenloser Account auf https://formspree.io).
+  3. Bilder im Ordner /assets durch eigene Fotos ersetzen (gleiche
+     Dateinamen beibehalten oder Pfade in index.html anpassen).
+  4. Social-Links (Instagram, SoundCloud) unten im Footer und im
+     Hero-Bereich anpassen.
+  5. SoundCloud/Spotify Embed-Links im Mixes-Bereich ersetzen.
+  6. WICHTIG (rechtliche Pflicht in Deutschland/EU): In impressum.html
+     und datenschutz.html alle [PLATZHALTER] durch deine echten Daten
+     ersetzen, bevor die Seite live geht. Ein fehlendes oder falsches
+     Impressum kann abgemahnt werden.
+=================================================================== -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Unbounded:wght@700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <div class="nav-inner container">
+    <a href="#home" class="logo">al<span>ucci</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#mixes" class="nav-link">Mixes</a>
+      <a href="#gallery" class="nav-link">Gallery</a>
+      <a href="#booking" class="nav-link nav-cta">Booking</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-noise" aria-hidden="true"></div>
+  <div class="container hero-content">
+    <p class="eyebrow reveal">Trance · Bounce</p>
+    <h1 class="hero-title reveal">alucci</h1>
+    <p class="hero-sub reveal">Verfügbar für Clubs, Festivals &amp; private Events.</p>
+    <div class="hero-actions reveal">
+      <a href="#booking" class="btn btn-primary">Jetzt buchen</a>
+      <a href="#mixes" class="btn btn-ghost">Mixes anhören</a>
+    </div>
+    <div class="hero-socials reveal">
+      <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram">IG</a>
+      <a href="#" target="_blank" rel="noopener noreferrer" aria-label="SoundCloud">SC</a>
+    </div>
+  </div>
+  <a href="#about" class="scroll-hint" aria-label="Nach unten scrollen">
+    <span></span>
+  </a>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <div class="about-img-wrap">
+        <img src="assets/dj-photo.jpg" alt="alucci beim Auflegen">
+      </div>
+    </div>
+    <div class="about-text reveal">
+      <p class="section-eyebrow">Über mich</p>
+      <h2 class="section-title">Sound, der bewegt.</h2>
+      <p>
+        alucci ist bekannt für energiegeladene Sets zwischen Trance und
+        Bounce. Seit über acht Jahren steht alucci auf Bühnen von
+        intimen Club-Nächten bis zu großen Festival-Mainstages und bringt
+        jedes Mal eine Crowd zum Kochen.
+      </p>
+      <p>
+        Ob Club, Festival, Corporate Event oder private Feier — alucci
+        passt das Set individuell an Location und Publikum an und sorgt
+        für den perfekten Vibe von der ersten bis zur letzten Minute.
+      </p>
+      <div class="genre-tags">
+        <span>Trance</span>
+        <span>Bounce</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MIXES ===== -->
+<section class="mixes" id="mixes">
+  <div class="container">
+    <p class="section-eyebrow center">Musik</p>
+    <h2 class="section-title center">Neueste Mixes</h2>
+    <div class="mixes-grid">
+      <div class="mix-embed reveal">
+        <iframe
+          title="SoundCloud Mix 1"
+          width="100%" height="166" scrolling="no" frameborder="no"
+          src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/soundcloud/soundcloud-you&color=%23ff2e88&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false">
+        </iframe>
+      </div>
+      <div class="mix-embed reveal">
+        <iframe
+          title="SoundCloud Mix 2"
+          width="100%" height="166" scrolling="no" frameborder="no"
+          src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/soundcloud/soundcloud-you&color=%2300e5ff&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false">
+        </iframe>
+      </div>
+      <div class="mix-embed reveal">
+        <iframe
+          title="SoundCloud Mix 3"
+          width="100%" height="166" scrolling="no" frameborder="no"
+          src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/soundcloud/soundcloud-you&color=%23b026ff&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false">
+        </iframe>
+      </div>
+    </div>
+    <p class="mixes-note">Embeds durch deine eigenen SoundCloud/Spotify-Links ersetzen (siehe Kommentar im HTML-Code).</p>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <p class="section-eyebrow center">Impressionen</p>
+    <h2 class="section-title center">Gallery</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal"><img src="assets/gallery-1.jpg" alt="Live Set 1" loading="lazy"></div>
+      <div class="gallery-item reveal"><img src="assets/gallery-2.jpg" alt="Live Set 2" loading="lazy"></div>
+      <div class="gallery-item reveal"><img src="assets/gallery-3.jpg" alt="Live Set 3" loading="lazy"></div>
+      <div class="gallery-item reveal"><img src="assets/gallery-4.jpg" alt="Live Set 4" loading="lazy"></div>
+      <div class="gallery-item reveal"><img src="assets/gallery-5.jpg" alt="Live Set 5" loading="lazy"></div>
+      <div class="gallery-item reveal"><img src="assets/gallery-6.jpg" alt="Live Set 6" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BOOKING FORM ===== -->
+<section class="booking" id="booking">
+  <div class="container booking-grid">
+    <div class="booking-intro reveal">
+      <p class="section-eyebrow">Booking</p>
+      <h2 class="section-title">Let's work together.</h2>
+      <p>
+        Du planst ein Event und möchtest alucci buchen? Fülle das
+        Formular aus — ich melde mich in der Regel innerhalb von
+        48 Stunden mit Verfügbarkeit und Angebot zurück.
+      </p>
+      <ul class="booking-info-list">
+        <li><strong>Direkt:</strong> booking@alucci.com</li>
+        <li><strong>Management:</strong> +49 000 0000000</li>
+        <li><strong>Standort:</strong> Berlin, Deutschland — weltweit buchbar</li>
+      </ul>
+    </div>
+
+    <form class="booking-form reveal" id="bookingForm" novalidate>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="name">Name *</label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-field">
+          <label for="email">E-Mail *</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+          <span class="error-msg"></span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label for="phone">Telefon</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel">
+        </div>
+        <div class="form-field">
+          <label for="eventType">Event-Art *</label>
+          <select id="eventType" name="eventType" required>
+            <option value="" disabled selected>Bitte wählen</option>
+            <option value="Club">Club</option>
+            <option value="Festival">Festival</option>
+            <option value="Private Feier">Private Feier</option>
+            <option value="Firmenevent">Firmenevent</option>
+            <option value="Hochzeit">Hochzeit</option>
+            <option value="Sonstiges">Sonstiges</option>
+          </select>
+          <span class="error-msg"></span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label for="eventDate">Datum der Veranstaltung *</label>
+          <input type="date" id="eventDate" name="eventDate" required>
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-field">
+          <label for="venue">Location / Stadt *</label>
+          <input type="text" id="venue" name="venue" required placeholder="z. B. Club X, Berlin">
+          <span class="error-msg"></span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label for="guests">Erwartete Gästezahl</label>
+          <input type="number" id="guests" name="guests" min="0" placeholder="z. B. 300">
+        </div>
+        <div class="form-field">
+          <label for="budget">Budget (€)</label>
+          <input type="text" id="budget" name="budget" placeholder="z. B. 1500–2000">
+        </div>
+      </div>
+
+      <div class="form-field">
+        <label for="message">Nachricht *</label>
+        <textarea id="message" name="message" rows="5" required placeholder="Erzähl mir mehr über dein Event: Uhrzeit, Set-Länge, Line-up, technische Ausstattung, etc."></textarea>
+        <span class="error-msg"></span>
+      </div>
+
+      <div class="form-field checkbox-field">
+        <input type="checkbox" id="consent" name="consent" required>
+        <label for="consent">Ich stimme zu, dass meine Angaben zur Bearbeitung meiner Booking-Anfrage gemäß der <a href="datenschutz.html" class="inline-link">Datenschutzerklärung</a> gespeichert und verarbeitet werden. *</label>
+        <span class="error-msg"></span>
+      </div>
+
+      <!-- Honeypot gegen Spam-Bots -->
+      <input type="text" name="_gotcha" class="honeypot" tabindex="-1" autocomplete="off">
+
+      <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+        <span class="btn-text">Booking-Anfrage senden</span>
+        <span class="btn-spinner" aria-hidden="true"></span>
+      </button>
+
+      <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <a href="#home" class="logo">al<span>ucci</span></a>
+    <div class="footer-socials">
+      <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+      <a href="#" target="_blank" rel="noopener noreferrer" aria-label="SoundCloud">SoundCloud</a>
+    </div>
+    <div class="footer-legal">
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </div>
+    <p class="footer-copy">&copy; <span id="year"></span> alucci. Alle Rechte vorbehalten.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Nach oben scrollen">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
