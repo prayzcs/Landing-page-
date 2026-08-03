@@ -1,5 +1,5 @@
 // ==========================================================================
-// DJ NAME — Booking Landing Page
+// Alucci — Booking Landing Page
 // ==========================================================================
 
 // Setze hier deine eigene Formspree-Endpoint-URL ein.

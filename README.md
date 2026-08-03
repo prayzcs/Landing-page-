@@ -1,4 +1,4 @@
-# DJ Booking Landing Page
+# Alucci — Booking Landing Page
 
 Vollständig funktionsfähige, responsive Landing Page für Booking-Anfragen
 von Promotern/Veranstaltern. Reines HTML/CSS/JS, kein Build-Prozess nötig.
@@ -12,8 +12,8 @@ von Promotern/Veranstaltern. Reines HTML/CSS/JS, kein Build-Prozess nötig.
 
 ## Setup
 
-1. **Künstlername**: Alle Vorkommen von `DJ NAME` in `index.html` durch deinen
-   Namen ersetzen (Titel, Hero, Logo, Footer, About-Text).
+1. **Künstlername**: Aktuell auf `Alucci` gesetzt (Titel, Hero, Logo, Footer,
+   About-Text in `index.html`). Bei Bedarf dort einfach ersetzen.
 
 2. **Booking-Formular aktivieren** (Formspree, kostenlos):
    - Account auf [formspree.io](https://formspree.io) erstellen
