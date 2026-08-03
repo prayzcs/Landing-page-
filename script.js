@@ -6,7 +6,7 @@
 // Registrierung (kostenlos): https://formspree.io
 // Nach dem Anlegen eines Formulars bekommst du eine URL wie:
 // "https://formspree.io/f/xxxxxxx" — hier eintragen:
-const FORMSPREE_ENDPOINT = "https://formspree.io/f/YOUR_FORM_ID";
+const FORMSPREE_ENDPOINT = "https://formspree.io/f/xbdnnnob";
 
 document.addEventListener("DOMContentLoaded", () => {
   initNav();
