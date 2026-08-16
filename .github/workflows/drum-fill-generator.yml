@@ -1,0 +1,51 @@
+name: Drum Fill Generator
+
+on:
+  push:
+    paths:
+      - 'DrumFillGenerator/**'
+      - '.github/workflows/drum-fill-generator.yml'
+  pull_request:
+    paths:
+      - 'DrumFillGenerator/**'
+      - '.github/workflows/drum-fill-generator.yml'
+  workflow_dispatch:
+
+jobs:
+  engine-tests:
+    name: Engine tests (Linux)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure engine only
+        run: cmake -S DrumFillGenerator -B build -DDFG_BUILD_PLUGIN=OFF -DCMAKE_BUILD_TYPE=Release
+
+      - name: Build
+        run: cmake --build build --config Release
+
+      - name: Run tests
+        run: ctest --test-dir build --output-on-failure
+
+  plugin:
+    name: VST3 (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure
+        run: cmake -S DrumFillGenerator -B build -DCMAKE_BUILD_TYPE=Release
+
+      - name: Build
+        run: cmake --build build --config Release --parallel 4
+
+      - name: Upload artefacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: drum-fill-generator-${{ matrix.os }}
+          path: build/DrumFillGenerator_artefacts/Release/
+          if-no-files-found: warn

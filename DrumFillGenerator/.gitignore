@@ -1,0 +1,20 @@
+# Build output
+build/
+build-*/
+cmake-build-*/
+*_artefacts/
+
+# JUCE fetch cache
+_deps/
+JuceLibraryCode/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.xcodeproj/
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
