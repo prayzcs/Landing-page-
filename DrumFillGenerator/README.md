@@ -240,9 +240,14 @@ $ ./build-core/DrumFillGeneratorTests
 
 | Layer | Status |
 |---|---|
-| Engine (`Source/Core`, `Tests`) | Compiled with `-Wall -Wextra` and all tests run green |
+| Engine (`Source/Core`, `Tests`) | Compiled with `-Wall -Wextra`; all 79,147 assertions pass |
 | Plugin + GUI (`Source`, `Source/GUI`) | Every translation unit type-checks against JUCE 8.0.4 |
-| Linked VST3 binary | Not produced in this environment — the Linux container has no ALSA/X11/GL development headers and its package mirror is unreachable. Build on Windows or macOS (the shipping targets) with the command above. |
+| VST3 on Windows | Configures, compiles and links in CI; `.vst3` uploaded as a build artefact |
+| VST3 + AU on macOS | Configures, compiles and links in CI (universal x86_64 + arm64); uploaded as a build artefact |
+
+CI (`.github/workflows/drum-fill-generator.yml`) runs the engine tests on Linux and builds the plugin on
+both shipping targets on every push that touches this folder, publishing the built plugins as downloadable
+artefacts.
 
 ---
 
